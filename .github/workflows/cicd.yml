@@ -15,12 +15,12 @@ jobs:
       - name: build the code
         run: echo "build the code"
   test:
-    runs-on: test the code
+    runs-on: ubuntu-latest
     steps:
       - name: test the code
         run: echo "test the code"
   deploy:
-    runs-on: deploy the code
+    runs-on: ubuntu-latest
     steps:
       -  name: deploy the code
          run: echo "deploy the code" 
