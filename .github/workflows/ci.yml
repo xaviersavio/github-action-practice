@@ -25,4 +25,4 @@ jobs:
         with:
           context: .
           push: true
-          tags:  ${{ vars.DOCKERHUB_USERNAME }}/your-image:latest
+          tags:  ${{ vars.DOCKERHUB_USERNAME }}/nginx-web:latest
